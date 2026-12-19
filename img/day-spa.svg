@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-label="Day Spa">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde7f1"/><stop offset="1" stop-color="#e6a1c2"/></linearGradient></defs>
+<rect width="400" height="300" fill="url(#g)"/>
+<circle cx="340" cy="54" r="54" fill="#fff" opacity=".25"/>
+<circle cx="48" cy="264" r="66" fill="#fff" opacity=".2"/>
+<g transform="translate(152.0 84.0) scale(0.960)" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M50 80c-20 0-32-14-32-30 14 0 26 8 32 20 6-12 18-20 32-20 0 16-12 30-32 30z"/><path d="M50 70c-8-12-8-30 0-45 8 15 8 33 0 45z"/></g>
+<text x="200" y="246" text-anchor="middle" font-family="Georgia, 'Playfair Display', serif" font-size="21" fill="#fff" font-style="italic">Day Spa</text>
+</svg>

@@ -98,16 +98,3 @@ window.addEventListener("scroll", () => {
 
   lastScroll = currentScroll
 })
-
-// Galeria - Modal de imagem (opcional)
-const galleryItems = document.querySelectorAll(".gallery-item")
-
-galleryItems.forEach((item) => {
-  item.addEventListener("click", () => {
-    const img = item.querySelector("img")
-    if (img) {
-      // Aqui você pode adicionar um modal para visualizar a imagem em tamanho maior
-      console.log("Imagem clicada:", img.src)
-    }
-  })
-})

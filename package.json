@@ -1,8 +1,10 @@
 {
-  "name": "my-v0-project",
-  "version": "0.1.0",
+  "name": "barbie-dream-stay",
+  "version": "1.0.0",
   "private": true,
+  "description": "Estudo de site para hospedagem temática: página inicial, quartos e experiências.",
+  "license": "MIT",
   "scripts": {
-    "build": "echo 'no build script'"
+    "start": "npx serve ."
   }
 }

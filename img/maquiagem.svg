@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-label="Maquiagem Profissional">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd1e3"/><stop offset="1" stop-color="#ff9ec7"/></linearGradient></defs>
+<rect width="400" height="300" fill="url(#g)"/>
+<circle cx="340" cy="54" r="54" fill="#fff" opacity=".25"/>
+<circle cx="48" cy="264" r="66" fill="#fff" opacity=".2"/>
+<g transform="translate(152.0 84.0) scale(0.960)" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M70 18l12 12-34 34-12-12z"/><path d="M36 52c-12 0-18 8-18 18 0 6-4 10-4 10s16 2 24-6c6-6 6-14 6-14"/></g>
+<text x="200" y="246" text-anchor="middle" font-family="Georgia, 'Playfair Display', serif" font-size="21" fill="#fff" font-style="italic">Maquiagem Profissional</text>
+</svg>
